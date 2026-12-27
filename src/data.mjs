@@ -88,7 +88,7 @@ export const INDUSTRIES = [
   },
 ];
 
-// Photo-to-capacity pairing is awaiting owner confirmation: see docs/OWNER-CHECKLIST.md.
+// Photo-to-capacity pairing confirmed by the owner, 27 December 2026.
 export const TRUCKS = [
   { tonnes: 5, img: 'truck-white', w: 720, h: 900, widths: [360, 720], alt: 'White Mercedes truck with enclosed box body parked inside a warehouse' },
   { tonnes: 5, img: 'truck-white-green', w: 720, h: 900, widths: [360, 720], alt: 'White Mercedes truck with enclosed box body and a green side stripe' },

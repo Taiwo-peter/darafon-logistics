@@ -2,7 +2,7 @@
 
 ## Must be settled before launch
 
-- [ ] **Truck photos and capacity.** The site shows the three Mercedes trucks as the 5-tonne units and the Volvo as the 10-tonne. This was inferred from the photos, not from documents. Confirm it, and confirm all four are owned by Darafon.
+- [x] **Truck photos and capacity.** The three Mercedes are the 5-tonne trucks and the Volvo is the 10-tonne (confirmed by the owner, 27 December 2026).
 - [ ] **Rated capacity.** Check 5 t, 10 t and the 25 t combined figure against vehicle documents.
 - [ ] **GPS tracking** is available on all four trucks.
 - [ ] **Office address:** "14A Walter Andem Street, U-turn, Abule Egba, Nigeria" is carried over from the old site and not independently verified.
