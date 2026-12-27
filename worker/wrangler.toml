@@ -1,0 +1,22 @@
+name = "darafon-enquiries"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://darafonlogistics.com"
+MAIL_TO = "info@darafonlogistics.com"
+MAIL_FROM = "Darafon Website <website@darafonlogistics.com>"
+
+# Enquiry copies, kept 90 days. The id is not a secret.
+[[kv_namespaces]]
+binding = "STORE"
+id = "8469e481d4bd4859a5e83f1f661cf48c"
+
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 6, period = 60 }
+
+# Secrets are never written here. Set them with:
+#   npx wrangler secret put RESEND_API_KEY
+#   npx wrangler secret put TURNSTILE_SECRET   (optional but recommended)
