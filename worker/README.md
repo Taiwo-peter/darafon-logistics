@@ -4,11 +4,11 @@ GitHub Pages cannot run server code, so the forms post to this Cloudflare Worker
 
 Needs a Cloudflare account and a Resend account. Check each provider's current plan limits before relying on a free tier.
 
-1. **Resend:** add the domain `darafonlogistics.com` and create the DNS records it lists at your DNS host (Namecheap). Add them alongside the existing Zoho records. Do not replace the existing MX or root SPF records, or company email will stop. Then create an API key limited to sending.
+1. **Resend:** add the domain `darafonlogistics.com` and create the DNS records it lists at your DNS host (Namecheap). Done 27 December 2026 with two CNAME records, `send` and `rsend`. Keep them alongside the existing Zoho records. Do not replace the existing MX or root SPF records, or company email will stop. Then create an API key limited to sending.
 2. **Worker** (Node 22 or newer), from this folder:
    ```
    npx wrangler login
-   npx wrangler kv namespace create STORE     # paste the id into wrangler.toml
+   npx wrangler kv namespace create STORE     # done; the id is in wrangler.toml
    npx wrangler secret put RESEND_API_KEY
    npx wrangler deploy                        # prints the Worker address
    ```
