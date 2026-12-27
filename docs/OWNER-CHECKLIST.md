@@ -6,7 +6,8 @@
 - [ ] **Rated capacity.** Check 5 t, 10 t and the 25 t combined figure against vehicle documents.
 - [ ] **GPS tracking** is available on all four trucks.
 - [ ] **Office address:** "14A Walter Andem Street, U-turn, Abule Egba, Nigeria" is carried over from the old site and not independently verified.
-- [ ] **Phone** 08164656855, **WhatsApp** +234 704 230 7690 and **email** info@darafonlogistics.com are active and monitored.
+- [x] **Phone and WhatsApp** both use +234 704 230 7690 (owner instruction, 27 December 2026; the previous phone number was removed).
+- [ ] **Email** info@darafonlogistics.com is active and monitored.
 - [ ] **Service commitments in the copy.** The site says terms are agreed in writing, you call customers if something changes on the road, delivery confirmation can be arranged, and vehicle and company documents can be sent to procurement teams. Confirm or ask for changes.
 - [ ] **Privacy notice** (`/privacy/`) reviewed, including the 90-day period and named providers.
 - [ ] **Form accounts:** Cloudflare and Resend (see `worker/README.md`).

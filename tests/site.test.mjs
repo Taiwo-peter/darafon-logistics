@@ -27,7 +27,7 @@ test('internal links, anchors and assets exist', () => {
 
 test('contact links use the published details', () => {
   for (const { f, html } of pages) {
-    for (const m of html.matchAll(/href="tel:([^"]+)"/g)) assert.equal(m[1], '+2348164656855', f);
+    for (const m of html.matchAll(/href="tel:([^"]+)"/g)) assert.equal(m[1], '+2347042307690', f);
     for (const m of html.matchAll(/href="mailto:([^"?]+)/g)) assert.equal(m[1], 'info@darafonlogistics.com', f);
     for (const m of html.matchAll(/wa\.me\/(\d+)/g)) assert.equal(m[1], '2347042307690', f);
   }
@@ -61,7 +61,7 @@ test('headings do not skip levels, ids are unique, images have alt text', () => 
 });
 
 test('no unfinished or unsupported wording', () => {
-  const banned = /lorem|coming soon|trusted by|mini.?truck|parcel|nigeria.s leading|nationwide|guaranteed|\d+% |guinness|indomie|dufil|undefined|\[object/i;
+  const banned = /lorem|coming soon|trusted by|mini.?truck|parcel|8164656855|816 465 6855|nigeria.s leading|nationwide|guaranteed|\d+% |guinness|indomie|dufil|undefined|\[object/i;
   for (const { f, html } of pages) assert.doesNotMatch(html.replace(/<script.*?<\/script>/gs, ''), banned, f);
 });
 

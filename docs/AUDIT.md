@@ -14,4 +14,4 @@ One HTML page and one stylesheet on GitHub Pages, from `Taiwo-peter/darafon-logi
 | Performance | 3.8 MB desktop, 2.0 MB mobile; 14 failed requests per visit; PNG files named `.jpg` | About 0.1 MB initial load, no failed requests |
 | SEO | No description, canonical, sitemap, robots, social tags or structured data; one URL | All added across nine indexable pages |
 | Accessibility | Automatic slider with no pause; mouse-only slider dots | Slider removed; keyboard and automated accessibility checks pass |
-| Kept | Logo, domain, phone, WhatsApp, email, address, map link, partner prompt | Unchanged details |
+| Kept | Logo, domain, WhatsApp, email, address, map link, partner prompt | Unchanged. The WhatsApp number is now also the phone number, at the owner’s request |
