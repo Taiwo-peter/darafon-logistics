@@ -2,7 +2,7 @@ import { btn, img, fleetCards, coverageMap, ctaBand, QUOTE, PARTNER } from '../c
 import { icon, truckOutline } from '../icons.mjs';
 import { SERVICES, INDUSTRIES } from '../data.mjs';
 
-const heroImg = { img: 'truck-volvo-view', widths: [480, 760, 890], w: 890, h: 1450, alt: 'Volvo haulage truck with an enclosed metal box body, seen from the front corner' };
+const heroImg = { img: 'truck-warehouse', widths: [480, 760, 1040], w: 1040, h: 860, alt: 'Enclosed box truck parked inside a warehouse' };
 const WHY = [
   ['Company-owned trucks', 'You deal with the company that owns the vehicles. Our current fleet is four trucks.'],
   ['Enclosed box bodies', 'Every truck has a closed cargo body, so packaged goods travel covered.'],

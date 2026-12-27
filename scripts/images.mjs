@@ -5,7 +5,7 @@ const IN = 'photos/', OUT = 'src/static/img/';
 
 // Crops remove camera watermarks. `blur` hides a readable number plate.
 const jobs = [
-  { out: 'truck-volvo-view', in: 'truck-volvo-view.jpeg', crop: [0, 10, 890, 1450], widths: [480, 760, 890] },
+  { out: 'truck-warehouse', in: 'truck-mercedes-warehouse.jpg', crop: [0, 480, 1040, 860], blur: [700, 655, 125, 70], widths: [480, 760, 1040] },
   { out: 'truck-volvo-side', in: 'truck-volvo-side.jpg', crop: [0, 110, 1080, 570], widths: [480, 760, 1080] },
   { out: 'truck-red', in: 'truck-mercedes-red.jpg', crop: [0, 110, 487, 609], widths: [360, 487] },
   { out: 'truck-white-green', in: 'truck-mercedes-white-green.jpg', crop: [0, 100, 780, 975], widths: [360, 720] },
