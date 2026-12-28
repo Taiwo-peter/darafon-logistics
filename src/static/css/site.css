@@ -4,15 +4,23 @@
 @font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(/fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(/fonts/barlow-semi-condensed-latin-700-normal.woff2) format("woff2")}
 
+/* Stand-ins shown while the web fonts load: Arial (Windows, Apple) and Roboto (Android),
+   resized to take up the same space so the text does not move when the real font arrives. */
+@font-face{font-family:"Body Arial";font-weight:400 600;src:local("Arial"),local("ArialMT"),local("Liberation Sans");size-adjust:96.3%;ascent-override:103.8%;descent-override:20.8%;line-gap-override:0%}
+@font-face{font-family:"Body Roboto";font-weight:400 600;src:local("Roboto"),local("Roboto Regular"),local("Roboto-Regular");size-adjust:96.7%;ascent-override:103.4%;descent-override:20.7%;line-gap-override:0%}
+@font-face{font-family:"Head Arial";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");size-adjust:84%;ascent-override:119%;descent-override:23.8%;line-gap-override:0%}
+@font-face{font-family:"Head Roboto";font-weight:600 700;src:local("Roboto Bold"),local("Roboto-Bold");size-adjust:89.7%;ascent-override:111.4%;descent-override:22.3%;line-gap-override:0%}
+
 :root{
   --navy:#10243a; --navy-2:#1b3652; --gold:#d6a84f; --gold-dark:#7d5a14;
   --ink:#26313d; --muted:#56626f; --line:#d9dee4; --field:#7f8b97; --tint:#f3f5f7; --white:#fff; --error:#a8261c;
-  --head:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+  --head:"Barlow Semi Condensed","Head Arial","Head Roboto","Arial Narrow",Arial,sans-serif;
+  --body:Barlow,"Body Arial","Body Roboto",system-ui,Arial,sans-serif;
   --gap:clamp(3.5rem,7vw,6rem);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:6.5rem;-webkit-text-size-adjust:100%}
-body{margin:0;font:400 1.0625rem/1.6 Barlow,system-ui,Arial,sans-serif;color:var(--ink);background:var(--white)}
+body{margin:0;font:400 1.0625rem/1.6 var(--body);color:var(--ink);background:var(--white)}
 img,svg{display:block;max-width:100%}
 img{height:auto}
 h1,h2,h3{font-family:var(--head);color:var(--navy);line-height:1.12;margin:0;text-wrap:balance}
@@ -34,7 +42,7 @@ a:hover{text-decoration-color:currentColor}
 .icon{width:2.25rem;height:2.25rem;color:var(--gold-dark);flex:none}
 
 /* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.65rem 1.35rem;border:2px solid transparent;border-radius:3px;font:600 1.0625rem/1.2 Barlow,system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.65rem 1.35rem;border:2px solid transparent;border-radius:3px;font:600 1.0625rem/1.2 var(--body);text-decoration:none;text-align:center;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
 .btn-gold{background:var(--gold);color:var(--navy)}
 .btn-gold:hover{background:#e5bd6c}
 .btn-navy{background:var(--navy);color:var(--white)}
@@ -204,7 +212,7 @@ figcaption{margin-top:.6rem;color:var(--muted);font-size:.95rem}
 .contact-list dt{color:var(--muted)}
 .contact-list dd{font:600 1.4rem/1.35 var(--head);overflow-wrap:anywhere}
 address{font-style:normal}
-.contact-list .small{display:inline-block;margin-top:.6rem;font:500 1.0625rem Barlow,sans-serif}
+.contact-list .small{display:inline-block;margin-top:.6rem;font:500 1.0625rem var(--body)}
 .contact-help h2,.quote-layout aside h2{font-size:1.35rem;margin-bottom:.6rem}
 .contact-help h2:not(:first-child),.quote-layout aside h2:not(:first-child){margin-top:2rem}
 .quote-layout aside{background:var(--tint);border-radius:4px;padding:1.75rem}
@@ -221,7 +229,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .optional{font-weight:400;color:var(--muted)}
 .nb{white-space:nowrap}
 .hint{display:block;margin-top:.3rem;color:var(--muted);font-size:.975rem;line-height:1.4}
-input:not([type=radio],[type=checkbox]),select,textarea{display:block;width:100%;min-height:3rem;margin-top:.35rem;padding:.6rem .8rem;border:1px solid var(--field);border-radius:3px;background:var(--white);color:var(--ink);font:400 1.0625rem/1.4 Barlow,system-ui,sans-serif}
+input:not([type=radio],[type=checkbox]),select,textarea{display:block;width:100%;min-height:3rem;margin-top:.35rem;padding:.6rem .8rem;border:1px solid var(--field);border-radius:3px;background:var(--white);color:var(--ink);font:400 1.0625rem/1.4 var(--body)}
 textarea{resize:vertical}
 input:focus,select:focus,textarea:focus{outline:3px solid #2b74c9;outline-offset:0;border-color:#2b74c9}
 input[type=radio],input[type=checkbox]{width:1.3rem;height:1.3rem;margin:0;accent-color:var(--navy);flex:none}
@@ -302,6 +310,7 @@ input[type=radio],input[type=checkbox]{width:1.3rem;height:1.3rem;margin:0;accen
   .card h3{margin:0 0 .3rem}
   .fleet-body dl div{padding:.4rem 0}
   .serve li{padding-block:1.05rem}
+  .jump ul{display:grid;grid-template-columns:1fr 1fr;gap:.25rem 1rem}
   .fleet-card{grid-column:1/-1}
   .fleet-card:not(.is-large) img{aspect-ratio:4/3;object-position:50% 45%}
   .fleet-card.is-large .fleet-body{padding:1.35rem 1.5rem 1.5rem}
