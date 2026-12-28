@@ -26,28 +26,23 @@ export const FORMS = {
     subject: 'Haulage quote request',
     groups: [
       {
-        legend: 'Your company',
-        fields: [
-          { name: 'company', label: 'Company name', type: 'text', required: true, max: 120, autocomplete: 'organization' },
-          { name: 'contact', label: 'Contact person', type: 'text', required: true, max: 100, autocomplete: 'name' },
-          { name: 'email', label: 'Business email', type: 'email', required: true, max: 160, autocomplete: 'email' },
-          { name: 'phone', label: 'Phone number', type: 'tel', required: true, max: 30, autocomplete: 'tel', hint: 'For example 0801 234 5678' },
-          { name: 'location', label: 'Company location', type: 'text', required: true, max: 160, hint: 'Area and state', wide: true },
-        ],
-      },
-      {
-        legend: 'The route',
+        legend: 'The job',
         fields: [
           { name: 'service', label: 'Type of service', type: 'select', required: true, options: SERVICES },
-          { name: 'pickupDate', label: 'Preferred pickup date', type: 'date', required: true },
-          { name: 'pickup', label: 'Pickup address', type: 'textarea', rows: 2, required: true, max: 300 },
-          { name: 'delivery', label: 'Delivery address', type: 'textarea', rows: 2, required: true, max: 300, hint: 'List each drop if there is more than one' },
           { name: 'schedule', label: 'Is this a one-off or recurring movement?', type: 'radio', required: true, options: [['one-off', 'One-off'], ['recurring', 'Recurring']] },
           { name: 'frequency', label: 'How often?', type: 'select', options: FREQUENCIES, requiredIf: ['schedule', 'recurring'] },
+          { name: 'pickupDate', label: 'Preferred pickup date', type: 'date', required: true },
         ],
       },
       {
-        legend: 'The cargo',
+        legend: 'Route',
+        fields: [
+          { name: 'pickup', label: 'Pickup address', type: 'textarea', rows: 2, required: true, max: 300 },
+          { name: 'delivery', label: 'Delivery address', type: 'textarea', rows: 2, required: true, max: 300, hint: 'List each drop if there is more than one' },
+        ],
+      },
+      {
+        legend: 'Load',
         fields: [
           { name: 'cargo', label: 'Cargo description', type: 'textarea', rows: 3, required: true, max: 800, hint: 'What the goods are and how they are packed', wide: true },
           { name: 'weight', label: 'Estimated cargo weight', type: 'number', required: true, min: 0, maxValue: 1000000 },
@@ -58,6 +53,16 @@ export const FORMS = {
           { name: 'offloading', label: 'Offloading assistance needed?', type: 'radio', required: true, options: YES_NO },
           { name: 'handling', label: 'Special handling instructions', type: 'textarea', rows: 3, max: 800 },
           { name: 'comments', label: 'Additional comments', type: 'textarea', rows: 3, max: 1500 },
+        ],
+      },
+      {
+        legend: 'Your company and contact',
+        fields: [
+          { name: 'company', label: 'Company name', type: 'text', required: true, max: 120, autocomplete: 'organization' },
+          { name: 'contact', label: 'Contact person', type: 'text', required: true, max: 100, autocomplete: 'name' },
+          { name: 'email', label: 'Business email', type: 'email', required: true, max: 160, autocomplete: 'email' },
+          { name: 'phone', label: 'Phone number', type: 'tel', required: true, max: 30, autocomplete: 'tel', hint: 'For example 0801 234 5678' },
+          { name: 'location', label: 'Company location', type: 'text', required: true, max: 160, hint: 'Area and state', wide: true },
         ],
       },
     ],

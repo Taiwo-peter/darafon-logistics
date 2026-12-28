@@ -34,6 +34,10 @@ test('frequency is needed only for recurring movements', () => {
   assert.deepEqual(errorsFor({ schedule: 'one-off', frequency: '' }), {});
   assert.equal(validate('quote', { ...quote, schedule: 'one-off' }).values.frequency, undefined);
 });
+test('the quote form asks about the job first and contact details last', () => {
+  assert.deepEqual(FORMS.quote.groups.map((g) => g.legend), ['The job', 'Route', 'Load', 'Your company and contact']);
+  assert.deepEqual(FORMS.quote.groups[0].fields.map((f) => f.name), ['service', 'schedule', 'frequency', 'pickupDate']);
+});
 test('unknown keys are dropped and the summary uses readable labels', () => {
   const { values } = validate('quote', { ...quote, evil: 'x' });
   assert.equal(values.evil, undefined);
