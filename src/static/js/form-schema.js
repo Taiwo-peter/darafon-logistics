@@ -30,8 +30,8 @@ export const FORMS = {
         fields: [
           { name: 'service', label: 'Type of service', type: 'select', required: true, options: SERVICES },
           { name: 'schedule', label: 'Is this a one-off or recurring movement?', type: 'radio', required: true, options: [['one-off', 'One-off'], ['recurring', 'Recurring']] },
-          { name: 'pickupDate', label: 'Preferred pickup date', type: 'date', required: true },
           { name: 'frequency', label: 'How often?', type: 'select', options: FREQUENCIES, requiredIf: ['schedule', 'recurring'] },
+          { name: 'pickupDate', label: 'Preferred pickup date', type: 'date', required: true },
         ],
       },
       {
